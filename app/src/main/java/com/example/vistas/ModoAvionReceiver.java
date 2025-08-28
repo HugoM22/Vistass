@@ -22,7 +22,9 @@ public class ModoAvionReceiver extends BroadcastReceiver {
     private void realizarLLmada(Context context) {
         try{
             Intent intent = new Intent(Intent.ACTION_CALL);
-            intent.setData(Uri.parse("tel:2664927834"));
+            intent.setData(Uri.parse("tel:2664553747"));
+
+
             intent.addFlags(Intent.FLAG_ACTIVITY_NEW_TASK);
             context.startActivity(intent);
         }catch (Exception ex){
